@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#06080e" />
+  <meta name="description" content="This series maps the Azure services that show up in .NET and cloud interviews." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@500;600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/site.css" />
+  <title>How to read — Azure Foundations</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-link" href="./index.html">
+        <span class="brand-logo-icon" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-title">Azure Foundations</span>
+          <span class="brand-tagline">App Service · Data · Messaging</span>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="./tracks/azure-api-management-gateway/index.html" title="Azure API Management Gateway">T1</a></li><li><a class="nav-link" href="./tracks/azure-app-containers/index.html" title="Azure App Containers">T2</a></li><li><a class="nav-link" href="./tracks/azure-app-service/index.html" title="Azure App Service">T3</a></li><li><a class="nav-link" href="./tracks/azure-cognitive-services/index.html" title="Azure Cognitive Services">T4</a></li><li><a class="nav-link" href="./tracks/azure-container-instances/index.html" title="Azure Container Instances">T5</a></li><li><a class="nav-link" href="./tracks/azure-cosmos-db/index.html" title="Azure Cosmos DB">T6</a></li><li><a class="nav-link" href="./tracks/azure-devops/index.html" title="Azure DevOps">T7</a></li><li><a class="nav-link" href="./tracks/azure-event-grid/index.html" title="Azure Event Grid">T8</a></li><li><a class="nav-link" href="./tracks/azure-functions/index.html" title="Azure Functions">T9</a></li><li><a class="nav-link" href="./tracks/azure-key-vault/index.html" title="Azure Key Vault">T10</a></li><li><a class="nav-link" href="./tracks/azure-redis-cache/index.html" title="Azure Redis Cache">T11</a></li><li><a class="nav-link" href="./tracks/azure-service-bus/index.html" title="Azure Service Bus">T12</a></li><li><a class="nav-link" href="./tracks/azure-services/index.html" title="Azure services">T13</a></li><li><a class="nav-link" href="./tracks/overview/index.html" title="Overview">T14</a></li>
+          <li><a class="nav-link active" href="./guide.html">Guide</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger-btn" type="button" data-open-search aria-label="Search notes">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-label">Search</span>
+          <kbd class="search-kbd">Ctrl K</kbd>
+        </button>
+        <button id="mobile-nav-toggle" class="mobile-nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div id="mobile-nav-backdrop" class="mobile-nav-backdrop" hidden></div>
+  <nav id="mobile-nav-panel" class="mobile-nav-panel" hidden>
+    <div class="mobile-nav-header">
+      <span>Navigate</span>
+      <button id="mobile-nav-close" class="mobile-nav-close" type="button" aria-label="Close menu">✕</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a class="mobile-nav-link" href="./index.html">Home</a></li>
+      <li><a class="mobile-nav-link" href="./tracks/azure-api-management-gateway/index.html">Azure API Management Gateway</a></li><li><a class="mobile-nav-link" href="./tracks/azure-app-containers/index.html">Azure App Containers</a></li><li><a class="mobile-nav-link" href="./tracks/azure-app-service/index.html">Azure App Service</a></li><li><a class="mobile-nav-link" href="./tracks/azure-cognitive-services/index.html">Azure Cognitive Services</a></li><li><a class="mobile-nav-link" href="./tracks/azure-container-instances/index.html">Azure Container Instances</a></li><li><a class="mobile-nav-link" href="./tracks/azure-cosmos-db/index.html">Azure Cosmos DB</a></li><li><a class="mobile-nav-link" href="./tracks/azure-devops/index.html">Azure DevOps</a></li><li><a class="mobile-nav-link" href="./tracks/azure-event-grid/index.html">Azure Event Grid</a></li><li><a class="mobile-nav-link" href="./tracks/azure-functions/index.html">Azure Functions</a></li><li><a class="mobile-nav-link" href="./tracks/azure-key-vault/index.html">Azure Key Vault</a></li><li><a class="mobile-nav-link" href="./tracks/azure-redis-cache/index.html">Azure Redis Cache</a></li><li><a class="mobile-nav-link" href="./tracks/azure-service-bus/index.html">Azure Service Bus</a></li><li><a class="mobile-nav-link" href="./tracks/azure-services/index.html">Azure services</a></li><li><a class="mobile-nav-link" href="./tracks/overview/index.html">Overview</a></li>
+      <li><a class="mobile-nav-link" href="./guide.html">Guide</a></li>
+    </ul>
+  </nav>
+  <main class="wrap">
+    <p class="kicker">How to read</p><div class="page-banner"><h1>Read the tracks in order</h1><p class="dek">This series maps the Azure services that show up in .NET and cloud interviews.</p></div><article class="prose"><h1 id="microsoft-azure-cloud-foundations">Microsoft Azure Cloud Foundations</h1>
+<p>Welcome to the Azure Cloud Foundations repository. This guide covers core Azure services, when to use each one, and the interview questions that usually follow.</p>
+<h2 id="table-of-contents">Table of Contents</h2>
+<h3 id="1-azure-basics">1. Azure Basics</h3>
+<ul>
+<li>1.1 <a href="#11-what-is-microsoft-azure">What is Microsoft Azure?</a></li>
+<li>1.2 <a href="#12-resource-group-arm-and-subscription">Resource group, ARM, and subscription</a></li>
+<li>1.3 <a href="#13-regions-and-availability-zones">Regions and availability zones</a></li>
+</ul>
+<h3 id="2-compute-hosting">2. Compute &amp; Hosting</h3>
+<ul>
+<li>2.1 <a href="#21-app-service">App Service</a></li>
+<li>2.2 <a href="#22-azure-functions">Azure Functions</a></li>
+<li>2.3 <a href="#23-containers-aci-container-apps-aks">Containers: ACI, Container Apps, AKS</a></li>
+</ul>
+<h3 id="3-data-messaging">3. Data &amp; Messaging</h3>
+<ul>
+<li>3.1 <a href="#31-storage-accounts-and-blob-tiers">Storage accounts and blob tiers</a></li>
+<li>3.2 <a href="#32-azure-sql-vs-cosmos-db">Azure SQL vs Cosmos DB</a></li>
+<li>3.3 <a href="#33-redis-cache">Redis cache</a></li>
+<li>3.4 <a href="#34-queue-storage-vs-service-bus-vs-event-grid">Queue Storage vs Service Bus vs Event Grid</a></li>
+</ul>
+<h3 id="4-edge-security-operations">4. Edge, Security &amp; Operations</h3>
+<ul>
+<li>4.1 <a href="#41-api-management">API Management</a></li>
+<li>4.2 <a href="#42-key-vault-and-managed-identity">Key Vault and managed identity</a></li>
+<li>4.3 <a href="#43-azure-devops">Azure DevOps</a></li>
+<li>4.4 <a href="#44-cognitive-services">Cognitive Services</a></li>
+</ul>
+<h3 id="5-study-tracks-in-this-repo">5. Study Tracks in This Repo</h3>
+<ul>
+<li>5.1 <a href="#51-topic-index">Topic index</a></li>
+</ul>
+<hr />
+<h2 id="1-azure-basics">1. Azure Basics</h2>
+<h3 id="1-1-what-is-microsoft-azure">1.1 What is Microsoft Azure?</h3>
+<ul>
+<li>Microsoft's cloud platform for compute, storage, data, networking, identity, and DevOps.</li>
+<li>Strong fit for .NET workloads and enterprise identity through Microsoft Entra ID.</li>
+</ul>
+<h3 id="1-2-resource-group-arm-and-subscription">1.2 Resource group, ARM, and subscription</h3>
+<ul>
+<li><strong>Subscription</strong>: billing and quota boundary.</li>
+<li><strong>Resource group</strong>: lifecycle container for related resources.</li>
+<li><strong>ARM</strong>: the control plane that deploys and manages resources from templates, Bicep, or portal actions.</li>
+</ul>
+<h3 id="1-3-regions-and-availability-zones">1.3 Regions and availability zones</h3>
+<ul>
+<li>A region is a geographic area. Availability zones are independent datacenters inside a region.</li>
+<li>Use zones or paired regions for high availability and disaster recovery.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h2 id="2-compute-hosting">2. Compute &amp; Hosting</h2>
+<h3 id="2-1-app-service">2.1 App Service</h3>
+<ul>
+<li>PaaS for web apps and APIs.</li>
+<li>An App Service Plan defines compute size and scale. Deployment slots support swap-based releases.</li>
+</ul>
+<h3 id="2-2-azure-functions">2.2 Azure Functions</h3>
+<ul>
+<li>Serverless event-driven compute with triggers and bindings.</li>
+<li>Consumption plan scales automatically and can cold start. Premium plan pre-warms instances.</li>
+</ul>
+<h3 id="2-3-containers-aci-container-apps-aks">2.3 Containers: ACI, Container Apps, AKS</h3>
+<ul>
+<li><strong>ACI</strong>: simple single-container or small group runs.</li>
+<li><strong>Container Apps</strong>: serverless containers with Dapr and scale rules.</li>
+<li><strong>AKS</strong>: managed Kubernetes for full orchestration control.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h2 id="3-data-messaging">3. Data &amp; Messaging</h2>
+<h3 id="3-1-storage-accounts-and-blob-tiers">3.1 Storage accounts and blob tiers</h3>
+<ul>
+<li>Blob, file, queue, and table storage live in a storage account.</li>
+<li>Blob tiers: Hot, Cool, Cold/Archive. Choose by access frequency.</li>
+</ul>
+<h3 id="3-2-azure-sql-vs-cosmos-db">3.2 Azure SQL vs Cosmos DB</h3>
+<ul>
+<li><strong>Azure SQL</strong>: relational, T-SQL, strong consistency, familiar for .NET apps.</li>
+<li><strong>Cosmos DB</strong>: globally distributed NoSQL with multiple APIs and tunable consistency.</li>
+</ul>
+<h3 id="3-3-redis-cache">3.3 Redis cache</h3>
+<ul>
+<li>In-memory cache for sessions, hot reads, and rate limiting.</li>
+<li>Patterns: cache-aside, write-through, TTL eviction.</li>
+</ul>
+<h3 id="3-4-queue-storage-vs-service-bus-vs-event-grid">3.4 Queue Storage vs Service Bus vs Event Grid</h3>
+<ul>
+<li><strong>Queue Storage</strong>: simple, cheap queue.</li>
+<li><strong>Service Bus</strong>: enterprise messaging with sessions, transactions, and dead-lettering.</li>
+<li><strong>Event Grid</strong>: reactive pub/sub for discrete events.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h2 id="4-edge-security-operations">4. Edge, Security &amp; Operations</h2>
+<h3 id="4-1-api-management">4.1 API Management</h3>
+<ul>
+<li>Gateway for publishing, securing, transforming, and throttling APIs.</li>
+<li>Policies handle JWT validation, rewrite, cache, and quotas.</li>
+</ul>
+<h3 id="4-2-key-vault-and-managed-identity">4.2 Key Vault and managed identity</h3>
+<ul>
+<li>Key Vault stores secrets, keys, and certificates.</li>
+<li>Managed identity lets Azure resources authenticate without storing credentials in code.</li>
+</ul>
+<h3 id="4-3-azure-devops">4.3 Azure DevOps</h3>
+<ul>
+<li>Boards, Repos, Pipelines, Test Plans, and Artifacts.</li>
+<li>Pipelines plus IaC produce repeatable build and release flows.</li>
+</ul>
+<h3 id="4-4-cognitive-services">4.4 Cognitive Services</h3>
+<ul>
+<li>Prebuilt AI APIs for vision, speech, language, and decision.</li>
+<li>Use when you need a managed model instead of training from scratch.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h2 id="5-study-tracks-in-this-repo">5. Study Tracks in This Repo</h2>
+<h3 id="5-1-topic-index">5.1 Topic index</h3>
+<ul>
+<li><a href="./Azure%20services/README.md">Azure services overview</a></li>
+<li><a href="./Azure%20App%20Service/README.md">App Service</a></li>
+<li><a href="./Azure%20Functions/README.md">Functions</a></li>
+<li><a href="./Azure%20App%20Containers/README.md">App Containers</a></li>
+<li><a href="./Azure%20Container%20Instances/README.md">Container Instances</a></li>
+<li><a href="./Azure%20Cosmos%20DB/README.md">Cosmos DB</a></li>
+<li><a href="./Azure%20Service%20Bus/README.md">Service Bus</a></li>
+<li><a href="./Azure%20Event%20Grid/README.md">Event Grid</a></li>
+<li><a href="./Azure%20Redis%20Cache/README.md">Redis Cache</a></li>
+<li><a href="./Azure%20Key%20Vault/README.md">Key Vault</a></li>
+<li><a href="./Azure%20API%20Management%20Gateway/README.md">API Management</a></li>
+<li><a href="./Azure%20DevOps/README.md">Azure DevOps</a></li>
+<li><a href="./Azure%20Cognitive%20Services/README.md">Cognitive Services</a></li>
+<li><a href="./Interview-Questions.md">Interview Questions</a></li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<p>Personal Project by Abhinav Jha</p></article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap"><p>Azure Foundations is a study series. Open a track, read the notes, then practice the questions aloud.</p></div>
+  </footer>
+  <div id="search-modal" class="search-modal-backdrop" aria-hidden="true">
+    <div class="search-modal-panel">
+      <div class="search-input-wrapper">
+        <input id="search-input" class="search-input" type="text" placeholder="Search notes, tracks, questions…" />
+        <kbd class="search-kbd" id="search-close-btn">ESC</kbd>
+      </div>
+      <div id="search-results" class="search-results-list"></div>
+    </div>
+  </div>
+  <script>window.SITE_SEARCH = [{"title":"Azure API Management Gateway - Advanced Demos","track":"Azure API Management Gateway","text":"# Azure API Management Gateway - Advanced Demos This folder contains advanced policy examples. ## Advanced Pattern: API Mocking Mocking allows frontend developers to work in parall","url":"./notes/azure-api-management-gateway-advanced-policies/index.html"},{"title":"Azure API Management (APIM) Demo","track":"Azure API Management Gateway","text":"# Azure API Management (APIM) Demo Azure API Management is a hybrid, multi-cloud management platform for APIs across all environments. ## Key Concepts for Interviews - **API Gatewa","url":"./notes/azure-api-management-gateway-readme/index.html"},{"title":"Azure App Containers - Dapr Integration","track":"Azure App Containers","text":"# Azure App Containers - Dapr Integration Azure Container Apps has first-class support for Dapr (Distributed Application Runtime). ## Why Dapr for Interviews? - **State Management*","url":"./notes/azure-app-containers-dapr-integration/index.html"},{"title":"Azure App Containers (Container Apps) Demo","track":"Azure App Containers","text":"# Azure App Containers (Container Apps) Demo This folder focuses on Azure Container Apps, the modern serverless container platform. ## Key Interview Questions - **When to choose AC","url":"./notes/azure-app-containers-readme/index.html"},{"title":"Azure App Service Demo","track":"Azure App Service","text":"# Azure App Service Demo Azure App Service is an HTTP-based service for hosting web applications, REST APIs, and mobile backends. ## Key Concepts for Interviews - **PaaS (Platform ","url":"./notes/azure-app-service-readme/index.html"},{"title":"Azure Cognitive Services Demo","track":"Azure Cognitive Services","text":"# Azure Cognitive Services Demo Azure Cognitive Services are cloud-based services with REST APIs and client library SDKs available to help you build cognitive intelligence into you","url":"./notes/azure-cognitive-services-readme/index.html"},{"title":"Azure Container Demos (ACI & Container Apps)","track":"Azure Container Instances","text":"# Azure Container Demos (ACI & Container Apps) Azure provides several ways to run containerized applications without managing VMs. ## Key Concepts for Interviews ### Azure Containe","url":"./notes/azure-container-instances-readme/index.html"},{"title":"Azure Cosmos DB Demo","track":"Azure Cosmos DB","text":"# Azure Cosmos DB Demo Azure Cosmos DB is a globally distributed, multi-model database service. ## Key Concepts for Interviews - **Partitioning**: - **Partition Key**: Critical for","url":"./notes/azure-cosmos-db-readme/index.html"},{"title":"Infrastructure as Code (Bicep)","track":"Azure DevOps","text":"# Infrastructure as Code (Bicep) Bicep is a Domain Specific Language (DSL) for deploying Azure resources declaratively. ## Why Bicep? - **Native to Azure**: Immediate support for a","url":"./notes/azure-devops-infrastructureascode/index.html"},{"title":"Azure DevOps Demo","track":"Azure DevOps","text":"# Azure DevOps Demo Azure DevOps provides developer services for support teams to plan work, collaborate on code development, and build and deploy applications. ## Key Concepts for","url":"./notes/azure-devops-readme/index.html"},{"title":"Azure Event Grid Demo","track":"Azure Event Grid","text":"# Azure Event Grid Demo Azure Event Grid is a highly scalable, serverless event broker. ## Key Concepts for Interviews - **Events vs. Messages**: - **Messages**: Contain data; the ","url":"./notes/azure-event-grid-readme/index.html"},{"title":"Azure Functions Demo","track":"Azure Functions","text":"# Azure Functions Demo Azure Functions is a serverless compute service that enables you to run event-triggered code without having to explicitly provision or manage infrastructure.","url":"./notes/azure-functions-readme/index.html"},{"title":"Azure Key Vault Demo","track":"Azure Key Vault","text":"# Azure Key Vault Demo Azure Key Vault is a cloud service for securely storing and accessing secrets. ## Key Concepts for Interviews - **Secrets**: Passwords, connection strings, A","url":"./notes/azure-key-vault-readme/index.html"},{"title":"Azure Redis Cache Demo","track":"Azure Redis Cache","text":"# Azure Redis Cache Demo Azure Cache for Redis provides an in-memory data store based on the Redis software. ## Key Concepts for Interviews - **Distributed Caching**: Shared cache ","url":"./notes/azure-redis-cache-readme/index.html"},{"title":"Azure Service Bus Demo","track":"Azure Service Bus","text":"# Azure Service Bus Demo Azure Service Bus is a fully managed enterprise message broker with message queues and publish-subscribe topics. ## Key Concepts for Interviews - **Queues*","url":"./notes/azure-service-bus-readme/index.html"},{"title":"Azure Key Vault Integration Pattern","track":"Azure services","text":"# Azure Key Vault Integration Pattern ## Overview Azure Key Vault is used to safeguard cryptographic keys and secrets used by cloud applications and services. ## Key Concepts - **S","url":"./notes/azure-services-keyvault-pattern/index.html"},{"title":"Azure Monitor & Application Insights","track":"Azure services","text":"# Azure Monitor & Application Insights ## Key Concepts - **Metrics**: Numerical values that describe some aspect of a system at a particular time. - **Logs**: Different types of da","url":"./notes/azure-services-monitoring-insights/index.html"},{"title":"Azure Networking: VNETs & Private Endpoints","track":"Azure services","text":"# Azure Networking: VNETs & Private Endpoints Security and isolation are critical for enterprise Azure deployments. ## Key Concepts - **VNET (Virtual Network)**: Your own private n","url":"./notes/azure-services-networking-security/index.html"},{"title":"Azure Services Overview & Architectural Patterns","track":"Azure services","text":"# Azure Services Overview & Architectural Patterns This folder contains a high-level overview of Azure's ecosystem and common patterns used in system design interviews. ## Top 5 Az","url":"./notes/azure-services-readme/index.html"},{"title":"Azure Storage Patterns","track":"Azure services","text":"# Azure Storage Patterns ## Storage Account Types - **Blob Storage**: Object storage (images, videos, backups) - **File Storage**: SMB file shares - **Queue Storage**: Simple messa","url":"./notes/azure-services-storage-patterns/index.html"},{"title":"Azure Interview Questions & Answers","track":"Overview","text":"# Azure Interview Questions & Answers ## Table of Contents | No. | Question | | --- | :--- | | 1 | [What is Microsoft Azure and why is it important?](#1-what-is-microsoft-azure-and","url":"./notes/interview-questions/index.html"},{"title":"Microsoft Azure Cloud Foundations","track":"Overview","text":"# Microsoft Azure Cloud Foundations Welcome to the Azure Cloud Foundations repository. This guide covers core Azure services, when to use each one, and the interview questions that","url":"./notes/readme/index.html"}];</script>
+  <script src="./assets/site.js"></script>
+</body>
+</html>

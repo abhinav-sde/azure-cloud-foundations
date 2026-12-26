@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#06080e" />
+  <meta name="description" content="Azure Interview Questions &amp; Answers" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@500;600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <title>Azure Interview Questions &amp; Answers — Azure Foundations</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-link" href="../../index.html">
+        <span class="brand-logo-icon" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-title">Azure Foundations</span>
+          <span class="brand-tagline">App Service · Data · Messaging</span>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="../../tracks/azure-api-management-gateway/index.html" title="Azure API Management Gateway">T1</a></li><li><a class="nav-link" href="../../tracks/azure-app-containers/index.html" title="Azure App Containers">T2</a></li><li><a class="nav-link" href="../../tracks/azure-app-service/index.html" title="Azure App Service">T3</a></li><li><a class="nav-link" href="../../tracks/azure-cognitive-services/index.html" title="Azure Cognitive Services">T4</a></li><li><a class="nav-link" href="../../tracks/azure-container-instances/index.html" title="Azure Container Instances">T5</a></li><li><a class="nav-link" href="../../tracks/azure-cosmos-db/index.html" title="Azure Cosmos DB">T6</a></li><li><a class="nav-link" href="../../tracks/azure-devops/index.html" title="Azure DevOps">T7</a></li><li><a class="nav-link" href="../../tracks/azure-event-grid/index.html" title="Azure Event Grid">T8</a></li><li><a class="nav-link" href="../../tracks/azure-functions/index.html" title="Azure Functions">T9</a></li><li><a class="nav-link" href="../../tracks/azure-key-vault/index.html" title="Azure Key Vault">T10</a></li><li><a class="nav-link" href="../../tracks/azure-redis-cache/index.html" title="Azure Redis Cache">T11</a></li><li><a class="nav-link" href="../../tracks/azure-service-bus/index.html" title="Azure Service Bus">T12</a></li><li><a class="nav-link" href="../../tracks/azure-services/index.html" title="Azure services">T13</a></li><li><a class="nav-link active" href="../../tracks/overview/index.html" title="Overview">T14</a></li>
+          <li><a class="nav-link" href="../../guide.html">Guide</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger-btn" type="button" data-open-search aria-label="Search notes">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-label">Search</span>
+          <kbd class="search-kbd">Ctrl K</kbd>
+        </button>
+        <button id="mobile-nav-toggle" class="mobile-nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div id="mobile-nav-backdrop" class="mobile-nav-backdrop" hidden></div>
+  <nav id="mobile-nav-panel" class="mobile-nav-panel" hidden>
+    <div class="mobile-nav-header">
+      <span>Navigate</span>
+      <button id="mobile-nav-close" class="mobile-nav-close" type="button" aria-label="Close menu">✕</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a class="mobile-nav-link" href="../../index.html">Home</a></li>
+      <li><a class="mobile-nav-link" href="../../tracks/azure-api-management-gateway/index.html">Azure API Management Gateway</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-app-containers/index.html">Azure App Containers</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-app-service/index.html">Azure App Service</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-cognitive-services/index.html">Azure Cognitive Services</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-container-instances/index.html">Azure Container Instances</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-cosmos-db/index.html">Azure Cosmos DB</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-devops/index.html">Azure DevOps</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-event-grid/index.html">Azure Event Grid</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-functions/index.html">Azure Functions</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-key-vault/index.html">Azure Key Vault</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-redis-cache/index.html">Azure Redis Cache</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-service-bus/index.html">Azure Service Bus</a></li><li><a class="mobile-nav-link" href="../../tracks/azure-services/index.html">Azure services</a></li><li><a class="mobile-nav-link active" href="../../tracks/overview/index.html">Overview</a></li>
+      <li><a class="mobile-nav-link" href="../../guide.html">Guide</a></li>
+    </ul>
+  </nav>
+  <main class="wrap">
+    <p class="breadcrumb-nav"><a href="../../index.html">Home</a> / <a href="../../tracks/overview/index.html">Overview</a> / <span>Azure Interview Questions &amp; Answers</span></p>
+        <article class="prose"><h1 id="azure-interview-questions-answers">Azure Interview Questions &amp; Answers</h1>
+<h2 id="table-of-contents">Table of Contents</h2>
+<div class="table-wrap"><table><thead><tr><th>No.</th><th>Question</th></tr></thead><tbody>
+<tr><td>1</td><td><a href="#1-what-is-microsoft-azure-and-why-is-it-important">What is Microsoft Azure and why is it important?</a></td></tr>
+<tr><td>2</td><td><a href="#2-explain-the-difference-between-paas-saas-and-iaas">Explain the difference between PaaS, SaaS, and IaaS.</a></td></tr>
+<tr><td>3</td><td><a href="#3-what-are-azure-regions-and-availability-zones">What are Azure Regions and Availability Zones?</a></td></tr>
+<tr><td>4</td><td><a href="#4-what-is-a-resource-group-in-azure">What is a Resource Group in Azure?</a></td></tr>
+<tr><td>5</td><td><a href="#5-what-is-the-azure-resource-manager-arm">What is the Azure Resource Manager (ARM)?</a></td></tr>
+<tr><td>6</td><td><a href="#6-explain-the-difference-between-vertical-scaling-and-horizontal-scaling">Explain the difference between Vertical Scaling and Horizontal Scaling.</a></td></tr>
+<tr><td>7</td><td><a href="#7-what-is-an-azure-app-service-plan">What is an Azure App Service Plan?</a></td></tr>
+<tr><td>8</td><td><a href="#8-what-are-azure-functions">What are Azure Functions?</a></td></tr>
+<tr><td>9</td><td><a href="#9-differentiate-between-azure-functions-and-webjobs">Differentiate between Azure Functions and WebJobs.</a></td></tr>
+<tr><td>10</td><td><a href="#10-what-are-the-different-types-of-azure-storage">What are the different types of Azure Storage?</a></td></tr>
+<tr><td>11</td><td><a href="#11-explain-the-concept-of-blob-storage-tiers-hot-cool-archive">Explain the concept of Blob Storage tiers (Hot, Cool, Archive).</a></td></tr>
+<tr><td>12</td><td><a href="#12-what-is-cosmos-db">What is Cosmos DB?</a></td></tr>
+<tr><td>13</td><td><a href="#13-what-is-an-azure-virtual-network-vnet">What is an Azure Virtual Network (VNet)?</a></td></tr>
+<tr><td>14</td><td><a href="#14-what-is-a-network-security-group-nsg">What is a Network Security Group (NSG)?</a></td></tr>
+<tr><td>15</td><td><a href="#15-explain-vnet-peering">Explain VNet Peering.</a></td></tr>
+<tr><td>16</td><td><a href="#16-what-is-azure-active-directory-azure-ad--microsoft-entra-id">What is Azure Active Directory (Azure AD) / Microsoft Entra ID?</a></td></tr>
+<tr><td>17</td><td><a href="#17-what-is-multi-factor-authentication-mfa">What is Multi-Factor Authentication (MFA)?</a></td></tr>
+<tr><td>18</td><td><a href="#18-what-is-role-based-access-control-rbac">What is Role-Based Access Control (RBAC)?</a></td></tr>
+<tr><td>19</td><td><a href="#19-what-is-azure-logic-apps">What is Azure Logic Apps?</a></td></tr>
+<tr><td>20</td><td><a href="#20-what-is-azure-service-bus">What is Azure Service Bus?</a></td></tr>
+<tr><td>21</td><td><a href="#21-difference-between-azure-queue-storage-and-service-bus-queues">Difference between Azure Queue Storage and Service Bus Queues.</a></td></tr>
+<tr><td>22</td><td><a href="#22-what-is-azure-sql-database">What is Azure SQL Database?</a></td></tr>
+<tr><td>23</td><td><a href="#23-what-are-dtus-in-azure-sql-database">What are DTUs in Azure SQL Database?</a></td></tr>
+<tr><td>24</td><td><a href="#24-what-is-azure-key-vault">What is Azure Key Vault?</a></td></tr>
+<tr><td>25</td><td><a href="#25-what-is-azure-application-insights">What is Azure Application Insights?</a></td></tr>
+<tr><td>26</td><td><a href="#26-what-is-azure-traffic-manager">What is Azure Traffic Manager?</a></td></tr>
+<tr><td>27</td><td><a href="#27-what-is-a-managed-identity-in-azure">What is a Managed Identity in Azure?</a></td></tr>
+<tr><td>28</td><td><a href="#28-what-is-azure-devops">What is Azure DevOps?</a></td></tr>
+<tr><td>29</td><td><a href="#29-what-is-azure-kubernetes-service-aks">What is Azure Kubernetes Service (AKS)?</a></td></tr>
+<tr><td>30</td><td><a href="#30-what-is-the-difference-between-azure-load-balancer-and-application-gateway">What is the difference between Azure Load Balancer and Application Gateway?</a></td></tr>
+<tr><td>31</td><td><a href="#31-what-is-azure-content-delivery-network-cdn">What is Azure Content Delivery Network (CDN)?</a></td></tr>
+<tr><td>32</td><td><a href="#32-what-is-the-azure-sla-service-level-agreement">What is the Azure SLA (Service Level Agreement)?</a></td></tr>
+<tr><td>33</td><td><a href="#33-what-are-logic-apps">What are Logic Apps?</a></td></tr>
+<tr><td>34</td><td><a href="#34-what-is-the-usage-of-azure-api-management">What is the usage of Azure API Management?</a></td></tr>
+<tr><td>35</td><td><a href="#35-what-is-azure-data-factory">What is Azure Data Factory?</a></td></tr>
+<tr><td>36</td><td><a href="#36-what-are-quickstart-templates">What are Quickstart templates?</a></td></tr>
+<tr><td>37</td><td><a href="#37-what-is-azure-monitor">What is Azure Monitor?</a></td></tr>
+<tr><td>38</td><td><a href="#38-what-is-the-difference-between-public-cloud-private-cloud-and-hybrid-cloud">What is the difference between Public Cloud, Private Cloud, and Hybrid Cloud?</a></td></tr>
+<tr><td>39</td><td><a href="#39-what-is-a-fault-domain-and-an-update-domain">What is a Fault Domain and an Update Domain?</a></td></tr>
+<tr><td>40</td><td><a href="#40-what-is-azure-blob-storage">What is Azure Blob Storage?</a></td></tr>
+</tbody></table></div>
+<hr />
+<h3 id="1-what-is-microsoft-azure-and-why-is-it-important">1. What is Microsoft Azure and why is it important?</h3>
+<p><strong>Microsoft Azure</strong> is a cloud computing platform and set of services offered by Microsoft. It allows you to build, deploy, and manage applications and services through global data centers. It provides a wide range of cloud services, including computing, analytics, storage, and networking.</p>
+<p><strong>Importance:</strong></p>
+<ul>
+<li><strong>Scalability:</strong> Easily scale resources up or down based on demand.</li>
+<li><strong>Cost-Effective:</strong> Pay-as-you-go model reduces upfront infrastructure costs.</li>
+<li><strong>Global Reach:</strong> Deploy applications near users worldwide for better performance.</li>
+<li><strong>Security:</strong> High-level security and compliance certifications.</li>
+<li><strong>Hybrid Capability:</strong> Seamlessly integrates with on-premises infrastructure.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="2-explain-the-difference-between-paas-saas-and-iaas">2. Explain the difference between PaaS, SaaS, and IaaS.</h3>
+<ul>
+<li><strong>IaaS (Infrastructure as a Service):</strong> You rent IT infrastructure—servers and virtual machines (VMs), storage, networks, operating systems—from a cloud provider on a pay-as-you-go basis. <strong>Example:</strong> Azure Virtual Machines.</li>
+<li><strong>PaaS (Platform as a Service):</strong> Provides a computing platform and environment for developers and operations teams to build, test, deploy, manage, and update software applications. You manage the applications and services, while the cloud provider manages the underlying infrastructure. <strong>Example:</strong> Azure App Service, Azure SQL Database.</li>
+<li><strong>SaaS (Software as a Service):</strong> A method for delivering software applications over the Internet, on demand and typically on a subscription basis. Cloud providers host and manage the software application and underlying infrastructure. <strong>Example:</strong> Microsoft 365, Dynamics 365.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="3-what-are-azure-regions-and-availability-zones">3. What are Azure Regions and Availability Zones?</h3>
+<ul>
+<li><strong>Azure Regions:</strong> A set of data centers deployed within a latency-defined perimeter and connected through a dedicated regional low-latency network.</li>
+<li><strong>Availability Zones:</strong> Physically separate locations within an Azure region. Each Availability Zone is made up of one or more data centers equipped with independent power, cooling, and networking. They offer high availability and protect against data center failures.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="4-what-is-a-resource-group-in-azure">4. What is a Resource Group in Azure?</h3>
+<p>A <strong>Resource Group</strong> is a container that holds related resources for an Azure solution. The resource group includes those resources that you want to manage as a group. You decide how to allocate resources to resource groups based on what makes the most sense for your organization. Resources generally share the same lifecycle (create, update, delete) within a group.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="5-what-is-the-azure-resource-manager-arm">5. What is the Azure Resource Manager (ARM)?</h3>
+<p><strong>Azure Resource Manager (ARM)</strong> is the deployment and management service for Azure. It provides a management layer that enables you to create, update, and delete resources in your Azure account. You manage your infrastructure through a declarative template (ARM Templates) rather than through scripts.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="6-explain-the-difference-between-vertical-scaling-and-horizontal-scaling">6. Explain the difference between Vertical Scaling and Horizontal Scaling.</h3>
+<ul>
+<li><strong>Vertical Scaling (Scale Up/Down):</strong> Increasing or decreasing the capacity of an existing resource. For example, moving to a larger VM size with more CPU and RAM.</li>
+<li><strong>Horizontal Scaling (Scale Out/In):</strong> Adding or removing instances of a resource. For example, adding more VMs to a load balancer configuration to handle increased traffic.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="7-what-is-an-azure-app-service-plan">7. What is an Azure App Service Plan?</h3>
+<p>An <strong>App Service Plan</strong> defines a set of compute resources for a web app to run. It acts as a container for your web apps and functions. It determines the region, number of VM instances, size of VM instances, and pricing tier (Free, Shared, Basic, Standard, Premium, Isolated) for the apps associated with it.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="8-what-are-azure-functions">8. What are Azure Functions?</h3>
+<p><strong>Azure Functions</strong> is a serverless compute service that lets you run event-triggered code without having to explicitly provision or manage infrastructure. You pay only for the compute time you consume.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="9-differentiate-between-azure-functions-and-webjobs">9. Differentiate between Azure Functions and WebJobs.</h3>
+<ul>
+<li><strong>Azure Functions:</strong> Serverless, event-driven, pay-per-execution (Consumption plan), automatic scaling. Best for small pieces of code or &quot;glue&quot; logic.</li>
+<li><strong>WebJobs:</strong> Part of Azure App Service. Runs background tasks in the COMPUTE context of your App Service (Web App). Best if you already have an App Service and want to run background tasks on the same VM.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="10-what-are-the-different-types-of-azure-storage">10. What are the different types of Azure Storage?</h3>
+<ul>
+<li><strong>Azure Blob Storage:</strong> Object storage for massive amounts of unstructured data (text, binary).</li>
+<li><strong>Azure Files:</strong> Managed file shares for cloud or on-premises deployments (SMB protocol).</li>
+<li><strong>Azure Queue Storage:</strong> Messaging store for reliable messaging between application components.</li>
+<li><strong>Azure Table Storage:</strong> NoSQL store for schemaless storage of structured data.</li>
+<li><strong>Azure Disk Storage:</strong> Block-level storage volumes for Azure VMs.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="11-explain-the-concept-of-blob-storage-tiers-hot-cool-archive">11. Explain the concept of Blob Storage tiers (Hot, Cool, Archive).</h3>
+<ul>
+<li><strong>Hot Tier:</strong> Optimized for storing data that is accessed frequently. Highest storage cost, lowest access cost.</li>
+<li><strong>Cool Tier:</strong> Optimized for storing data that is infrequently accessed and stored for at least 30 days. Lower storage cost than Hot, higher access cost.</li>
+<li><strong>Archive Tier:</strong> Optimized for storing data that is rarely accessed and stored for at least 180 days with flexible latency requirements (e.g., hours). Lowest storage cost, highest retrieval cost.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="12-what-is-cosmos-db">12. What is Cosmos DB?</h3>
+<p><strong>Azure Cosmos DB</strong> is a fully managed NoSQL database for modern app development. It offers single-digit millisecond response times, and automatic and instant scalability, along with guaranteed speed at any scale. It supports multiple APIs including JSON (Core), MongoDB, Cassandra, Gremlin, and Table.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="13-what-is-an-azure-virtual-network-vnet">13. What is an Azure Virtual Network (VNet)?</h3>
+<p><strong>Azure VNet</strong> is the fundamental building block for your private network in Azure. VNet enables many types of Azure resources, such as Azure Virtual Machines (VMs), to securely communicate with each other, the internet, and on-premises networks. It provides isolation and segmentation.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="14-what-is-a-network-security-group-nsg">14. What is a Network Security Group (NSG)?</h3>
+<p>A <strong>Network Security Group (NSG)</strong> allows you to filter network traffic to and from Azure resources in an Azure virtual network. An NSG contains security rules that allow or deny inbound network traffic to, or outbound network traffic from, several types of Azure resources.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="15-explain-vnet-peering">15. Explain VNet Peering.</h3>
+<p><strong>VNet Peering</strong> connects two Azure virtual networks. Once peered, the virtual networks appear as one for connectivity purposes. Traffic between virtual machines in peered virtual networks creates a private connection through the Microsoft backbone network, without needing gateways or public Internet.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="16-what-is-azure-active-directory-azure-ad-microsoft-entra-id">16. What is Azure Active Directory (Azure AD) / Microsoft Entra ID?</h3>
+<p><strong>Microsoft Entra ID</strong> (formerly Azure Active Directory) is Microsoft's cloud-based identity and access management service. It helps your employees sign in and access resources in:</p>
+<ul>
+<li>External resources, such as Microsoft 365, the Azure portal, and thousands of other SaaS applications.</li>
+<li>Internal resources, such as apps on your corporate network and intranet, along with any cloud apps developed by your own organization.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="17-what-is-multi-factor-authentication-mfa">17. What is Multi-Factor Authentication (MFA)?</h3>
+<p><strong>MFA</strong> is a process where a user is prompted during the sign-in process for an additional form of identification, such as to enter a code on their cellphone or to provide a fingerprint scan. It provides a higher level of security than just a password.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="18-what-is-role-based-access-control-rbac">18. What is Role-Based Access Control (RBAC)?</h3>
+<p><strong>RBAC</strong> is a system that provides fine-grained access management of scale. Using RBAC, you can segregate duties within your team and grant only the amount of access to users that they need to perform their jobs.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="19-what-is-azure-logic-apps">19. What is Azure Logic Apps?</h3>
+<p><strong>Azure Logic Apps</strong> is a cloud service that helps you create and run automated workflows that integrate your apps, data, services, and systems. You can use it to build scalable solutions for app integration, data integration, system integration, enterprise application integration (EAI), and business-to-business (B2B) communication.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="20-what-is-azure-service-bus">20. What is Azure Service Bus?</h3>
+<p><strong>Azure Service Bus</strong> is a fully managed enterprise integration message broker. It is most commonly used to decouple applications and services from each other and is a reliable and secure platform for asynchronous transfer of data and state.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="21-difference-between-azure-queue-storage-and-service-bus-queues">21. Difference between Azure Queue Storage and Service Bus Queues.</h3>
+<ul>
+<li><strong>Azure Queue Storage:</strong> Simple queue for storing large numbers of messages. Good for simple work backlogs. Can store millions of messages.</li>
+<li><strong>Service Bus Queues:</strong> More advanced messaging features like Publish/Subscribe (via Topics), First-In-First-Out (FIFO) ordering, transactions, and duplicate detection. Better for enterprise messaging.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="22-what-is-azure-sql-database">22. What is Azure SQL Database?</h3>
+<p><strong>Azure SQL Database</strong> is a fully managed platform as a service (PaaS) database engine that handles most of the database management functions such as upgrading, patching, backups, and monitoring without user involvement. It runs on the latest stable version of the SQL Server database engine.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="23-what-are-dtus-in-azure-sql-database">23. What are DTUs in Azure SQL Database?</h3>
+<p><strong>DTU (Database Transaction Unit)</strong> is a unit of measure for the resources that are guaranteed to be available to a standalone Azure SQL Database. It represents a blended measure of CPU, memory, and data I/O and transaction log I/O.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="24-what-is-azure-key-vault">24. What is Azure Key Vault?</h3>
+<p><strong>Azure Key Vault</strong> is a cloud service for securely storing and accessing secrets. A secret is anything that you want to tightly control access to, such as API keys, passwords, certificates, or cryptographic keys.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="25-what-is-azure-application-insights">25. What is Azure Application Insights?</h3>
+<p><strong>Application Insights</strong> is a feature of Azure Monitor, is an extensible Application Performance Management (APM) service for developers and DevOps professionals. Use it to monitor your live applications. It will automatically detect performance anomalies, and includes powerful analytics tools to help you diagnose issues and to understand what users actually do with your app.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="26-what-is-azure-traffic-manager">26. What is Azure Traffic Manager?</h3>
+<p><strong>Azure Traffic Manager</strong> is a DNS-based traffic load balancer. This service allows you to distribute traffic to your public facing applications across the global Azure regions. It also provides your public endpoints with high availability and quick responsiveness.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="27-what-is-a-managed-identity-in-azure">27. What is a Managed Identity in Azure?</h3>
+<p><strong>Managed Identities</strong> provide an identity for applications to use when connecting to resources that support Azure AD authentication. Applications may use the managed identity to obtain Azure AD tokens. This removes the need for developers to manage credentials (like connection strings or passwords) within the code.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="28-what-is-azure-devops">28. What is Azure DevOps?</h3>
+<p><strong>Azure DevOps</strong> provides developer services for support teams to plan work, collaborate on code development, and build and deploy applications. Services include:</p>
+<ul>
+<li><strong>Azure Boards:</strong> Agile planning.</li>
+<li><strong>Azure Repos:</strong> Git repositories.</li>
+<li><strong>Azure Pipelines:</strong> CI/CD automation.</li>
+<li><strong>Azure Test Plans:</strong> Testing tools.</li>
+<li><strong>Azure Artifacts:</strong> Package management.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="29-what-is-azure-kubernetes-service-aks">29. What is Azure Kubernetes Service (AKS)?</h3>
+<p><strong>AKS</strong> simplifies deploying a managed Kubernetes cluster in Azure by offloading the operational overhead to Azure. As a hosted Kubernetes service, Azure handles critical tasks, like health monitoring and maintenance. The Kubernetes masters are managed by Azure (and free), you only manage and pay for the agent nodes.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="30-what-is-the-difference-between-azure-load-balancer-and-application-gateway">30. What is the difference between Azure Load Balancer and Application Gateway?</h3>
+<ul>
+<li><strong>Azure Load Balancer:</strong> Works at Layer 4 (Transport Layer - TCP/UDP). Distributes traffic based on IP address and port. Good for non-HTTP(S) traffic.</li>
+<li><strong>Azure Application Gateway:</strong> Works at Layer 7 (Application Layer - HTTP/HTTPS). Supports web-specific features like SSL termination, cookie-based session affinity, and URL-based routing. Includes a Web Application Firewall (WAF).</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="31-what-is-azure-content-delivery-network-cdn">31. What is Azure Content Delivery Network (CDN)?</h3>
+<p><strong>Azure CDN</strong> is a global content delivery network solution for delivering high-bandwidth content. It caches static web content at strategically placed locations (Points of Presence) to provide maximum throughput for delivering content to users.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="32-what-is-the-azure-sla-service-level-agreement">32. What is the Azure SLA (Service Level Agreement)?</h3>
+<p>An <strong>SLA</strong> describes Microsoft's commitments for uptime and connectivity. Each Azure service has a specific SLA (e.g., 99.9%, 99.95%, 99.99%). If Microsoft does not achieve and maintain the Service Levels for each Service as described in the SLA, you might be eligible for a credit towards a portion of your monthly service fees.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="33-what-are-logic-apps">33. What are Logic Apps?</h3>
+<p>(Similar to #19) <strong>Logic Apps</strong> provide a way to simplify and implement scalable integrations and workflows in the cloud. It provides a visual designer to model and automate your process as a series of steps known as a workflow.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="34-what-is-the-usage-of-azure-api-management">34. What is the usage of Azure API Management?</h3>
+<p><strong>Azure API Management</strong> helps organizations publish APIs to external, partner, and internal developers to unlock the potential of their data and services. It provides a gateway for the API calls, a publisher portal for API management, and a developer portal for API documentation and onboarding.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="35-what-is-azure-data-factory">35. What is Azure Data Factory?</h3>
+<p><strong>Azure Data Factory</strong> is a cloud-based data integration service that allows you to create data-driven workflows in the cloud for orchestrating and automating data movement and data transformation. It's often used for ETL (Extract, Transform, Load) processes.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="36-what-are-quickstart-templates">36. What are Quickstart templates?</h3>
+<p><strong>Quickstart templates</strong> are ready-to-deploy ARM templates that are community-contributed. They provide a quick way to deploy various Azure resources and solutions without writing the template from scratch.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="37-what-is-azure-monitor">37. What is Azure Monitor?</h3>
+<p><strong>Azure Monitor</strong> helps you maximize the availability and performance of your applications and services. It delivers a comprehensive solution for collecting, analyzing, and acting on telemetry from your cloud and on-premises environments. It includes Metrics, Logs, and Alerts.</p>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="38-what-is-the-difference-between-public-cloud-private-cloud-and-hybrid-cloud">38. What is the difference between Public Cloud, Private Cloud, and Hybrid Cloud?</h3>
+<ul>
+<li><strong>Public Cloud:</strong> Services are offered over the public internet and available to anyone who wants to purchase them. (e.g., Azure, AWS).</li>
+<li><strong>Private Cloud:</strong> Computing resources used exclusively by a single business or organization. Can be located on-premises or hosted by a third-party service provider.</li>
+<li><strong>Hybrid Cloud:</strong> Combines public and private clouds, bound together by technology that allows data and applications to be shared between them.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="39-what-is-a-fault-domain-and-an-update-domain">39. What is a Fault Domain and an Update Domain?</h3>
+<ul>
+<li><strong>Fault Domain:</strong> A logical group of hardware that shares a common power source and network switch. (Think: Rack). Azure ensures VMs in an Availability Set are spread across different Fault Domains.</li>
+<li><strong>Update Domain:</strong> A logical group of underlying hardware that can undergo maintenance or be rebooted at the same time. Azure ensures updates are pushed to one Update Domain at a time.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr />
+<h3 id="40-what-is-azure-blob-storage">40. What is Azure Blob Storage?</h3>
+<p>(See #10, expanded) <strong>Blob Storage</strong> is optimized for storing massive amounts of unstructured data. It's ideal for:</p>
+<ul>
+<li>Serving images or documents directly to a browser.</li>
+<li>Storing files for distributed access.</li>
+<li>Streaming video and audio.</li>
+<li>Writing to log files.</li>
+<li>Storing data for backup and restore, disaster recovery, and archiving.</li>
+</ul>
+<p><a href="#table-of-contents">Back to Top</a></p>
+<hr /></article>
+        <div class="pager">
+          <a href="../azure-services-storage-patterns/index.html">← Azure Storage Patterns</a>
+          <a href="../readme/index.html">Microsoft Azure Cloud Foundations →</a>
+        </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap"><p>Azure Foundations is a study series. Open a track, read the notes, then practice the questions aloud.</p></div>
+  </footer>
+  <div id="search-modal" class="search-modal-backdrop" aria-hidden="true">
+    <div class="search-modal-panel">
+      <div class="search-input-wrapper">
+        <input id="search-input" class="search-input" type="text" placeholder="Search notes, tracks, questions…" />
+        <kbd class="search-kbd" id="search-close-btn">ESC</kbd>
+      </div>
+      <div id="search-results" class="search-results-list"></div>
+    </div>
+  </div>
+  <script>window.SITE_SEARCH = [{"title":"Azure API Management Gateway - Advanced Demos","track":"Azure API Management Gateway","text":"# Azure API Management Gateway - Advanced Demos This folder contains advanced policy examples. ## Advanced Pattern: API Mocking Mocking allows frontend developers to work in parall","url":"../azure-api-management-gateway-advanced-policies/index.html"},{"title":"Azure API Management (APIM) Demo","track":"Azure API Management Gateway","text":"# Azure API Management (APIM) Demo Azure API Management is a hybrid, multi-cloud management platform for APIs across all environments. ## Key Concepts for Interviews - **API Gatewa","url":"../azure-api-management-gateway-readme/index.html"},{"title":"Azure App Containers - Dapr Integration","track":"Azure App Containers","text":"# Azure App Containers - Dapr Integration Azure Container Apps has first-class support for Dapr (Distributed Application Runtime). ## Why Dapr for Interviews? - **State Management*","url":"../azure-app-containers-dapr-integration/index.html"},{"title":"Azure App Containers (Container Apps) Demo","track":"Azure App Containers","text":"# Azure App Containers (Container Apps) Demo This folder focuses on Azure Container Apps, the modern serverless container platform. ## Key Interview Questions - **When to choose AC","url":"../azure-app-containers-readme/index.html"},{"title":"Azure App Service Demo","track":"Azure App Service","text":"# Azure App Service Demo Azure App Service is an HTTP-based service for hosting web applications, REST APIs, and mobile backends. ## Key Concepts for Interviews - **PaaS (Platform ","url":"../azure-app-service-readme/index.html"},{"title":"Azure Cognitive Services Demo","track":"Azure Cognitive Services","text":"# Azure Cognitive Services Demo Azure Cognitive Services are cloud-based services with REST APIs and client library SDKs available to help you build cognitive intelligence into you","url":"../azure-cognitive-services-readme/index.html"},{"title":"Azure Container Demos (ACI & Container Apps)","track":"Azure Container Instances","text":"# Azure Container Demos (ACI & Container Apps) Azure provides several ways to run containerized applications without managing VMs. ## Key Concepts for Interviews ### Azure Containe","url":"../azure-container-instances-readme/index.html"},{"title":"Azure Cosmos DB Demo","track":"Azure Cosmos DB","text":"# Azure Cosmos DB Demo Azure Cosmos DB is a globally distributed, multi-model database service. ## Key Concepts for Interviews - **Partitioning**: - **Partition Key**: Critical for","url":"../azure-cosmos-db-readme/index.html"},{"title":"Infrastructure as Code (Bicep)","track":"Azure DevOps","text":"# Infrastructure as Code (Bicep) Bicep is a Domain Specific Language (DSL) for deploying Azure resources declaratively. ## Why Bicep? - **Native to Azure**: Immediate support for a","url":"../azure-devops-infrastructureascode/index.html"},{"title":"Azure DevOps Demo","track":"Azure DevOps","text":"# Azure DevOps Demo Azure DevOps provides developer services for support teams to plan work, collaborate on code development, and build and deploy applications. ## Key Concepts for","url":"../azure-devops-readme/index.html"},{"title":"Azure Event Grid Demo","track":"Azure Event Grid","text":"# Azure Event Grid Demo Azure Event Grid is a highly scalable, serverless event broker. ## Key Concepts for Interviews - **Events vs. Messages**: - **Messages**: Contain data; the ","url":"../azure-event-grid-readme/index.html"},{"title":"Azure Functions Demo","track":"Azure Functions","text":"# Azure Functions Demo Azure Functions is a serverless compute service that enables you to run event-triggered code without having to explicitly provision or manage infrastructure.","url":"../azure-functions-readme/index.html"},{"title":"Azure Key Vault Demo","track":"Azure Key Vault","text":"# Azure Key Vault Demo Azure Key Vault is a cloud service for securely storing and accessing secrets. ## Key Concepts for Interviews - **Secrets**: Passwords, connection strings, A","url":"../azure-key-vault-readme/index.html"},{"title":"Azure Redis Cache Demo","track":"Azure Redis Cache","text":"# Azure Redis Cache Demo Azure Cache for Redis provides an in-memory data store based on the Redis software. ## Key Concepts for Interviews - **Distributed Caching**: Shared cache ","url":"../azure-redis-cache-readme/index.html"},{"title":"Azure Service Bus Demo","track":"Azure Service Bus","text":"# Azure Service Bus Demo Azure Service Bus is a fully managed enterprise message broker with message queues and publish-subscribe topics. ## Key Concepts for Interviews - **Queues*","url":"../azure-service-bus-readme/index.html"},{"title":"Azure Key Vault Integration Pattern","track":"Azure services","text":"# Azure Key Vault Integration Pattern ## Overview Azure Key Vault is used to safeguard cryptographic keys and secrets used by cloud applications and services. ## Key Concepts - **S","url":"../azure-services-keyvault-pattern/index.html"},{"title":"Azure Monitor & Application Insights","track":"Azure services","text":"# Azure Monitor & Application Insights ## Key Concepts - **Metrics**: Numerical values that describe some aspect of a system at a particular time. - **Logs**: Different types of da","url":"../azure-services-monitoring-insights/index.html"},{"title":"Azure Networking: VNETs & Private Endpoints","track":"Azure services","text":"# Azure Networking: VNETs & Private Endpoints Security and isolation are critical for enterprise Azure deployments. ## Key Concepts - **VNET (Virtual Network)**: Your own private n","url":"../azure-services-networking-security/index.html"},{"title":"Azure Services Overview & Architectural Patterns","track":"Azure services","text":"# Azure Services Overview & Architectural Patterns This folder contains a high-level overview of Azure's ecosystem and common patterns used in system design interviews. ## Top 5 Az","url":"../azure-services-readme/index.html"},{"title":"Azure Storage Patterns","track":"Azure services","text":"# Azure Storage Patterns ## Storage Account Types - **Blob Storage**: Object storage (images, videos, backups) - **File Storage**: SMB file shares - **Queue Storage**: Simple messa","url":"../azure-services-storage-patterns/index.html"},{"title":"Azure Interview Questions & Answers","track":"Overview","text":"# Azure Interview Questions & Answers ## Table of Contents | No. | Question | | --- | :--- | | 1 | [What is Microsoft Azure and why is it important?](#1-what-is-microsoft-azure-and","url":"./index.html"},{"title":"Microsoft Azure Cloud Foundations","track":"Overview","text":"# Microsoft Azure Cloud Foundations Welcome to the Azure Cloud Foundations repository. This guide covers core Azure services, when to use each one, and the interview questions that","url":"../readme/index.html"}];</script>
+  <script src="../../assets/site.js"></script>
+</body>
+</html>
